@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: Replace https://example.com with the site's real domain, and replace the placeholder item below with real articles as they are published (Phase 9). -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The AI Practical</title>
+    <link>https://example.com/</link>
+    <description>Practical guides to using AI tools for everyday work, learning, and small projects — without the hype.</description>
+    <language>en</language>
+    <atom:link href="https://example.com/feed.xml" rel="self" type="application/rss+xml" />
+    <!-- TODO: Replace the placeholder item below with each real published article. -->
+    <item>
+      <title>[TODO: First article title]</title>
+      <link>https://example.com/articles/</link>
+      <guid isPermaLink="false">TODO-REPLACE-WITH-ARTICLE-URL-OR-ID</guid>
+      <description>[TODO: Short summary of the first published article.]</description>
+    </item>
+  </channel>
+</rss>

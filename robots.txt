@@ -1,0 +1,6 @@
+# robots.txt for The AI Practical
+
+User-agent: *
+Allow: /
+
+Sitemap: https://riad185.github.io/ai-business-website/sitemap.xml
