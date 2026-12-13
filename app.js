@@ -1,6 +1,7 @@
 /* The AI Practical — progressive enhancement only. Works fully without JS. */
 (function () {
   "use strict";
+  document.documentElement.classList.add("js");
 
   // Footer year
   var y = document.getElementById("year");
