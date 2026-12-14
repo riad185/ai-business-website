@@ -506,3 +506,74 @@ h1, h2, h3, .mega-type, .site-title a { font-family: "Space Grotesk", "Inter", s
 .reveal { opacity: 1; transform: none; }
 .js .reveal { opacity: 0; transform: translateY(22px); }
 .js .reveal.in-view { opacity: 1; transform: none; }
+
+/* ===== Root-style layer: centered mega hero, pill CTAs, alternating features ===== */
+.root-header .header-inner { align-items: center; }
+.header-cta { padding: .5rem 1.2rem; }
+.button-pill { border-radius: 999px; }
+.button-lime-xl { padding: 1rem 2.2rem; font-size: 1.05rem; text-transform: none; letter-spacing: 0; }
+.root-hero { padding: 5.5rem 0 4rem; text-align: center; position: relative; overflow: hidden; }
+.hero-center { display: flex; flex-direction: column; align-items: center; }
+.kicker {
+  text-transform: lowercase; letter-spacing: .02em; font-weight: 600; color: var(--lime);
+  font-size: 1.05rem; margin: 0 0 1rem;
+}
+.kicker.center { text-align: center; }
+.root-h1 {
+  font-size: clamp(3.4rem, 10vw, 7.5rem); line-height: .98; letter-spacing: -.03em;
+  text-transform: none; margin: 0 0 1.4rem; font-weight: 700;
+}
+.root-h1 .lime { color: var(--lime); }
+.root-sub { font-size: clamp(1.05rem, 2.4vw, 1.35rem); color: var(--muted); max-width: 44rem; margin: 0 auto 2.2rem; line-height: 1.55; }
+.root-sub.center { text-align: center; }
+.root-h2 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.04; letter-spacing: -.02em; margin: 0 0 1.2rem; }
+.root-h2.center { text-align: center; }
+.center { text-align: center; }
+.hero-visual-frame { position: relative; width: min(1020px, 100%); margin-top: 3rem; }
+.hero-visual-frame img {
+  width: 100%; height: clamp(300px, 52vw, 560px); object-fit: cover; display: block;
+  border-radius: 32px; border: 1px solid rgba(163,230,53,.35);
+  box-shadow: 0 50px 120px rgba(0,0,0,.6), 0 0 90px rgba(163,230,53,.12);
+}
+.ellipse-ring {
+  position: absolute; border: 1.5px solid rgba(163,230,53,.4); border-radius: 50%;
+  pointer-events: none;
+}
+.ring-a { width: 340px; height: 340px; top: -120px; left: -90px; }
+.ring-b { width: 220px; height: 220px; bottom: -80px; right: -50px; border-color: rgba(234,255,243,.25); }
+.floating-card {
+  position: absolute; background: rgba(8, 32, 20, .88); backdrop-filter: blur(8px);
+  border: 1px solid rgba(163,230,53,.5); border-radius: 18px; padding: .8rem 1.2rem;
+  display: flex; flex-direction: column; align-items: flex-start; box-shadow: 0 18px 40px rgba(0,0,0,.5);
+  animation: floaty 5s ease-in-out infinite alternate;
+}
+.floating-card b { font-size: 1.7rem; color: var(--lime); line-height: 1; }
+.floating-card span { color: var(--muted); font-size: .8rem; }
+.fc-1 { left: 4%; top: 12%; }
+.fc-2 { right: 4%; bottom: 12%; animation-delay: -2.5s; }
+.feature-row { padding: 5.5rem 0; }
+.feature-grid { display: grid; gap: 3rem; align-items: center; }
+@media (min-width: 64rem) {
+  .feature-grid { grid-template-columns: 1fr 1.15fr; }
+  .feature-grid.flip { direction: rtl; }
+  .feature-grid.flip > * { direction: ltr; }
+}
+.feature-copy h2 { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.05; letter-spacing: -.02em; margin: 0 0 1.2rem; }
+.feature-copy p { color: var(--muted); font-size: 1.12rem; line-height: 1.65; max-width: 30rem; }
+.feature-visual { position: relative; }
+.feature-visual img {
+  width: 100%; height: clamp(280px, 40vw, 480px); object-fit: cover; display: block;
+  border-radius: 28px; border: 1px solid var(--border); box-shadow: 0 30px 70px rgba(0,0,0,.5);
+}
+.root-grid-section { padding: 5rem 0; }
+.root-pack-grid { margin-top: 3rem; }
+.final-cta { padding: 7rem 0; position: relative; overflow: hidden; text-align: center; }
+.final-cta .container { position: relative; display: flex; flex-direction: column; align-items: center; }
+.ring-c { width: 520px; height: 520px; top: 50%; left: 50%; transform: translate(-50%,-50%); opacity: .5; }
+.root-footer { padding-top: 3rem; }
+.footer-grid { display: grid; gap: 2rem; grid-template-columns: 1fr; }
+@media (min-width: 44rem) { .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1fr; } }
+.footer-grid h3 { margin-top: 0; font-size: 1rem; }
+.footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.footer-grid a { color: var(--muted); text-decoration: none; }
+.footer-grid a:hover { color: var(--lime); }
