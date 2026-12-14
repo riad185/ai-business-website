@@ -58,3 +58,13 @@
     });
   });
 })();
+
+  // Waybar-style live clock (Hyprland bar)
+  var clockEl = document.getElementById("waybar-clock");
+  if (clockEl) {
+    var tick = function () {
+      var d = new Date();
+      clockEl.textContent = d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + "  ·  " + d.toLocaleDateString([], { weekday: "short" });
+    };
+    tick(); setInterval(tick, 30000);
+  }

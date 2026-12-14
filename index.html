@@ -8,7 +8,7 @@
   <title>The AI Practical — The shop is open</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="alternate" type="application/rss+xml" title="The AI Practical RSS feed" href="feed.xml">
 </head>
@@ -17,7 +17,7 @@
 
   <header class="site-header ferns-header">
     <div class="container header-inner">
-      <p class="site-title"><a href="index.html">✦ <span class="brand-name">Practical</span></a></p>
+      <div class="waybar-left"><span class="ws-dot active" aria-hidden="true"></span><span class="ws-dot" aria-hidden="true"></span><span class="ws-dot" aria-hidden="true"></span><p class="site-title"><a href="index.html">✦ <span class="brand-name">Practical</span></a></p></div>
       <nav aria-label="Primary">
         <ul class="nav-list">
           <li><a href="index.html" aria-current="page">Home</a></li>
@@ -29,7 +29,7 @@
       <form class="nav-search" role="search" onsubmit="return false" aria-label="Search packs">
         <input type="search" placeholder="Search packs…" aria-label="Search packs">
       </form>
-      <a class="button button-pill header-cta" href="shop.html">▶ Shop</a>
+      <span class="waybar-clock" id="waybar-clock" aria-hidden="true">--:--</span><a class="button button-pill header-cta" href="shop.html">▶ Shop</a>
     </div>
   </header>
 
@@ -50,11 +50,13 @@
           </div>
           <div class="tilt-card reveal" aria-hidden="true">
             <img src="assets/team.jpg" alt="">
-            <div class="tilt-card-tag">13 packs · from $6</div>
-            <div class="tilt-card-rows">
-              <span>50 AI Prompts for Freelancers <b>$12</b></span>
-              <span>Business Checklist Pack <b>$9</b></span>
-              <span>AI YouTube Creator Pack <b>$9</b></span>
+            <div class="term-bar"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span><span class="term-title">~/shop — zsh</span></div>
+            <div class="term-body">
+              <p><span class="prompt">$</span> ls ~/shop/packs</p>
+              <p class="term-out">13 packs · prompts · checklists · templates</p>
+              <p><span class="prompt">$</span> pay --chain base --asset USDC</p>
+              <p class="term-out ok">✓ verified on-chain · file delivered</p>
+              <p><span class="prompt">$</span> <span class="cursor-blink">▋</span></p>
             </div>
           </div>
         </div>
