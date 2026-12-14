@@ -3,132 +3,140 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The AI Practical — real AI guides, prompt packs and digital products for people who get things done. From $6, pay with USDC or ETH.">
-  <meta name="theme-color" content="#05120c">
-  <title>The AI Practical — Not Just AI. Built to Work.</title>
+  <meta name="description" content="The AI Practical — the shop is open. AI prompt packs, checklists, templates and planners from $6. Pay with USDC or ETH.">
+  <meta name="theme-color" content="#07070d">
+  <title>The AI Practical — The shop is open</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="alternate" type="application/rss+xml" title="The AI Practical RSS feed" href="feed.xml">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="site-header root-header">
+  <header class="site-header ferns-header">
     <div class="container header-inner">
-      <p class="site-title"><a href="index.html">✦ THE AI PRACTICAL</a></p>
+      <p class="site-title"><a href="index.html">✦ <span class="brand-name">Practical</span></a></p>
       <nav aria-label="Primary">
         <ul class="nav-list">
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="articles/index.html">Guides</a></li>
           <li><a href="shop.html">Shop</a></li>
-          <li><a href="about.html">About</a></li>
+          <li><a href="shop.html#how-to-pay">Pay</a></li>
         </ul>
       </nav>
-      <a class="button button-pill header-cta" href="shop.html">Shop packs</a>
+      <form class="nav-search" role="search" onsubmit="return false" aria-label="Search packs">
+        <input type="search" placeholder="Search packs…" aria-label="Search packs">
+      </form>
+      <a class="button button-pill header-cta" href="shop.html">▶ Shop</a>
     </div>
   </header>
 
   <main id="main-content" tabindex="-1">
-
-    <!-- HERO: giant centered statement + pill CTA + product visual -->
-    <section class="root-hero">
-      <div class="container hero-center">
-        <p class="kicker">✦ Real tools for real work</p>
-        <h1 class="root-h1">Not Just AI.<br>Built to <span class="lime">Work.</span></h1>
-        <p class="root-sub">Practical guides, powerful prompt packs, and limitless checklists for freelancers, sellers, teachers, students and small businesses that get things done.</p>
-        <div class="hero-ctas">
-          <a class="button button-pill button-lime-xl" href="shop.html">Shop the packs <span aria-hidden="true">→</span></a>
-          <a class="play-link" href="assets/website-promo-v8.mp4"><span class="play-btn" aria-hidden="true">▶</span> Watch the film</a>
-        </div>
-        <div class="hero-visual-frame reveal">
-          <div class="ellipse-ring ring-a" aria-hidden="true"></div>
-          <div class="ellipse-ring ring-b" aria-hidden="true"></div>
-          <img src="assets/hero-ai.jpg" alt="Glossy 3D AI letters with glowing network lines" width="1400" height="800">
-          <div class="floating-card fc-1" aria-hidden="true"><b>13</b><span>product packs</span></div>
-          <div class="floating-card fc-2" aria-hidden="true"><b>$6+</b><span>USDC · ETH</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURE ROWS (alternating, Root-style) -->
-    <section class="feature-row">
-      <div class="container feature-grid">
-        <div class="feature-copy reveal">
-          <p class="kicker">work faster</p>
-          <h2>Write in minutes,<br>not hours.</h2>
-          <p>50 copy-paste prompts for client emails, proposals, invoices and research — plus templates that keep your voice. Verify-first checklists included, so nothing goes out unchecked.</p>
-          <a class="button button-pill" href="shop.html">Get the Freelancer Pack — $12</a>
-        </div>
-        <div class="feature-visual reveal"><img src="assets/team.jpg" alt="Colleagues working together at a laptop" loading="lazy"></div>
-      </div>
-    </section>
-
-    <section class="feature-row">
-      <div class="container feature-grid flip">
-        <div class="feature-copy reveal">
-          <p class="kicker">learn faster</p>
-          <h2>Study smarter,<br>on any device.</h2>
-          <p>60-second AI tips on video, deep-dive guides on the site, and study prompts that turn your own notes into flashcards and plans — with academic integrity built in.</p>
-          <a class="button button-pill" href="articles/index.html">Read the guides</a>
-        </div>
-        <div class="feature-visual reveal"><img src="assets/phone.jpg" alt="Smartphone with everyday apps" loading="lazy"></div>
-      </div>
-    </section>
-
-    <section class="feature-row">
-      <div class="container feature-grid">
-        <div class="feature-copy reveal">
-          <p class="kicker">pay your way</p>
-          <h2>Crypto checkout,<br>verified on-chain.</h2>
-          <p>USDC on Base or Polygon, ETH on Base — straight to our public wallet, no accounts, no card forms. Every payment is verified on the blockchain before your file is delivered.</p>
-          <a class="button button-pill" href="shop.html#how-to-pay">See how to pay</a>
-        </div>
-        <div class="feature-visual reveal"><img src="assets/analytics.jpg" alt="Laptop showing growth analytics dashboard" loading="lazy"></div>
-      </div>
-    </section>
-
-    <!-- APPS GRID: endless packs -->
-    <section class="section root-grid-section" aria-labelledby="packs-heading">
+    <!-- Giant image-filled wordmark (Ferns signature) -->
+    <section class="ferns-hero">
       <div class="container">
-        <p class="kicker center">the shop</p>
-        <h2 id="packs-heading" class="root-h2 center">Endless packs for<br>everyday work.</h2>
-        <p class="root-sub center">Thirteen practical products — prompts, checklists, templates and planners. From $6, delivered after on-chain verification.</p>
-        <div class="card-grid root-pack-grid">
-          <article class="card tilt reveal"><p class="card-tag">Freelancers</p><h3>50 AI Prompts for Freelancers</h3><p class="price">$12</p><a href="shop.html">View →</a></article>
-          <article class="card tilt reveal"><p class="card-tag">Business</p><h3>Business Checklist Pack</h3><p class="price">$9</p><a href="shop.html">View →</a></article>
-          <article class="card tilt reveal"><p class="card-tag">Careers</p><h3>AI Resume &amp; Job Pack</h3><p class="price">$7</p><a href="shop.html">View →</a></article>
-          <article class="card tilt reveal"><p class="card-tag">Creators</p><h3>AI YouTube Creator Pack</h3><p class="price">$9</p><a href="shop.html">View →</a></article>
-          <article class="card tilt reveal"><p class="card-tag">Sellers</p><h3>AI Prompts for Online Sellers</h3><p class="price">$8</p><a href="shop.html">View →</a></article>
-          <article class="card tilt reveal"><p class="card-tag">Teachers</p><h3>AI Prompts for Teachers</h3><p class="price">$7</p><a href="shop.html">View →</a></article>
+        <h1 class="mega-word" aria-label="The AI Practical">PRACTICAL</h1>
+        <div class="ferns-hero-grid">
+          <div class="ferns-hero-copy reveal">
+            <h2 class="ferns-h2">The shop is open.<br>Come in, find your tools.</h2>
+            <p>The AI Practical is a small shop for people who work: prompt packs, checklists, templates and planners for freelancers, sellers, teachers, students and small businesses. Start with a free guide, grab a pack when you need it.</p>
+            <p class="cta-row">
+              <a class="button button-pill button-lime-xl" href="shop.html">▶ Shop now</a>
+              <a class="text-link" href="articles/index.html">or read the free guides</a>
+            </p>
+            <p class="live-dot"><span class="dot" aria-hidden="true"></span> <b>13 packs</b> live · from $6 · USDC &amp; ETH accepted</p>
+          </div>
+          <div class="tilt-card reveal" aria-hidden="true">
+            <img src="assets/team.jpg" alt="">
+            <div class="tilt-card-tag">13 packs · from $6</div>
+            <div class="tilt-card-rows">
+              <span>50 AI Prompts for Freelancers <b>$12</b></span>
+              <span>Business Checklist Pack <b>$9</b></span>
+              <span>AI YouTube Creator Pack <b>$9</b></span>
+            </div>
+          </div>
         </div>
-        <p class="center"><a class="button button-pill" href="shop.html">See all 13 packs</a></p>
       </div>
     </section>
 
-    <!-- FINAL CTA -->
+    <!-- Giant-number stats strip -->
+    <section class="stats-strip" aria-label="Shop numbers">
+      <div class="container stats-grid">
+        <p><b><span data-count="13">13</span></b><span>packs in the shop</span></p>
+        <p><b><span data-count="50">50</span>+</b><span>prompts in the top pack</span></p>
+        <p><b><span data-count="76">76</span></b><span>business checklists</span></p>
+        <p><b>$<span data-count="6">6</span></b><span>starting price</span></p>
+      </div>
+    </section>
+
+    <!-- Two-option cards (Ferns signature) -->
+    <section class="section">
+      <div class="container">
+        <h2 class="ferns-h2-sm">Start free. Upgrade when it pays off.</h2>
+        <p class="section-sub">Both use the same shop account-free checkout — neither asks for a subscription or a card form.</p>
+        <div class="option-grid">
+          <article class="option-card reveal">
+            <h3>Walk in</h3>
+            <p>Free guides, from any browser. The quickest way in.</p>
+            <ul class="check-list">
+              <li>Opens right here. Nothing to install.</li>
+              <li>Every guide, no sign-up wall.</li>
+              <li>60-second tips + deep dives.</li>
+            </ul>
+            <a class="button button-pill button-ghost" href="articles/index.html">Read the guides</a>
+          </article>
+          <article class="option-card featured reveal">
+            <h3>Become a regular</h3>
+            <p>The packs. Everything in the guides, plus:</p>
+            <ul class="check-list">
+              <li><a href="shop.html">13 ready-to-use products</a>, from $6.</li>
+              <li>Copy-paste prompts &amp; templates.</li>
+              <li>USDC / ETH checkout, verified on-chain.</li>
+              <li>Delivered by email after verification.</li>
+            </ul>
+            <a class="button button-pill button-lime-xl" href="shop.html">Browse the shop</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container prose">
+        <h2 id="faq-heading" class="ferns-h2-sm">Questions</h2>
+        <p class="section-sub">Anything else, email <a href="mailto:riadaltop@hotmail.com">riadaltop@hotmail.com</a>.</p>
+        <details><summary>How do I pay?</summary><p>Send USDC on Base or Polygon, or ETH on Base, to the public wallet on the <a href="shop.html#how-to-pay">shop page</a>, then email your transaction hash and the product name.</p></details>
+        <details><summary>How fast is delivery?</summary><p>Payments are verified on-chain manually at launch — usually within a few hours. You then receive your download link by email.</p></details>
+        <details><summary>Do I need an account?</summary><p>No. No sign-up, no subscription. The guides are free and the packs are one-time purchases.</p></details>
+        <details><summary>What exactly do I get?</summary><p>A complete digital pack: ready-to-use prompts, checklists, templates or planners, exactly as described on each product card in the <a href="shop.html">shop</a>.</p></details>
+        <details><summary>Is it safe to use AI output?</summary><p>Our packs teach a verify-first workflow. AI can be wrong — always check facts, prices and claims before you send or publish anything.</p></details>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
     <section class="final-cta">
       <div class="container center">
-        <div class="ellipse-ring ring-c" aria-hidden="true"></div>
-        <h2 class="root-h2">The era of real AI tools<br>for real work is here.</h2>
-        <p class="root-sub center">Whether you're freelancing, selling, teaching or studying — we put you in control.</p>
-        <a class="button button-pill button-lime-xl" href="shop.html">Shop the packs <span aria-hidden="true">→</span></a>
+        <h2 class="root-h2">The shop is open.</h2>
+        <p class="root-sub center">Find your people — and your packs.</p>
+        <a class="button button-pill button-lime-xl" href="shop.html">▶ Shop now</a>
+        <p class="note" style="margin-top:1rem">Watch the film: <a href="assets/website-promo-v8.mp4">website-promo-v8.mp4</a></p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer root-footer">
+  <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <p class="site-title"><a href="index.html">✦ THE AI PRACTICAL</a></p>
-        <p class="note">Real tools for real work.<br><a href="mailto:riadaltop@hotmail.com">riadaltop@hotmail.com</a></p>
+        <p class="site-title"><a href="index.html">✦ Practical</a></p>
+        <p class="note">The AI Practical — a small shop for real work.<br><a href="mailto:riadaltop@hotmail.com">riadaltop@hotmail.com</a></p>
       </div>
-      <nav aria-label="Shop"><h3>Shop</h3><ul><li><a href="shop.html">All packs</a></li><li><a href="shop.html#how-to-pay">How to pay (crypto)</a></li></ul></nav>
-      <nav aria-label="Resources"><h3>Guides</h3><ul><li><a href="articles/index.html">Articles</a></li><li><a href="feed.xml">RSS feed</a></li></ul></nav>
-      <nav aria-label="Company"><h3>Company</h3><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li></ul></nav>
+      <nav aria-label="Shop"><h3>Shop</h3><ul><li><a href="shop.html">All packs</a></li><li><a href="shop.html#how-to-pay">How to pay</a></li></ul></nav>
+      <nav aria-label="Guides"><h3>Guides</h3><ul><li><a href="articles/index.html">Articles</a></li><li><a href="feed.xml">RSS</a></li></ul></nav>
+      <nav aria-label="Company"><h3>Company</h3><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="affiliate-disclosure.html">Disclosure</a></li></ul></nav>
     </div>
-    <div class="container"><p><small>&copy; <span id="year">2026</span> The AI Practical. Organize. Grow. Thrive.</small></p></div>
+    <div class="container"><p><small>&copy; <span id="year">2026</span> The AI Practical.</small></p></div>
   </footer>
   <script src="app.js" defer></script>
 </body>
